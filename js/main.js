@@ -44,7 +44,8 @@ const subtitleLocales = {
 	Chinese: 'zh-Hans',
 	TraditionalChinese: 'zh-Hant',
 	Japanese: 'ja',
-	Korean: 'ko'
+	Korean: 'ko',
+	Thai: 'th'
 };
 
 const CHARACTER = 'CH0326';
@@ -62,9 +63,9 @@ const AUDIO_DETAIL = [
                 "水に落ちる寸前に！こうやって捕まえられたのですから！"
             ],
             English: [
-                "Saaaafe!",
-                "Fufu... The kite's safety has been protected!",
-                "I caught it just like this, right before it fell into the water!"
+                "Safe!",
+                "Fufu... And the kite's peace has been preserved!",
+                "Just before it fell into the water! I caught it!"
             ],
             Chinese: [
                 "啊，安全啦！",
@@ -72,15 +73,16 @@ const AUDIO_DETAIL = [
                 "在它快要掉进水里的前一秒！像这样被我接住啦！"
             ],
             TraditionalChinese: [
-                "啊，安全啦！",
-                "呵呵……風箏的和平守住了！",
-                "在它快要掉進水裡的前一秒！像這樣被我接住啦！"
+                "Safe！",
+                "呵呵……風箏的和平守護成功！",
+                "就在掉進水裡的前一刻！像這樣被我抓住了！"
             ],
             Korean: [
-                "아뇨!",
-                "똥구리, 비행기의 안전은 보호되었습니다!",
-                "물 속으로 떨어지기 전에 이렇게 잡았어요!"
-            ]
+                "세이-프!!",
+                "후후……연의 평화는 지켜졌습니다!",
+                "물에 떨어지기 직전! 이렇게 잡아냈으니까요!"
+            ],
+            Thai: ["เซฟ!!","ฮุฮุ... สันติสุขของว่าว ได้รับการปกป้องแล้วค่ะ!","ก็ฉันรับเอาไว้ได้! ก่อนจะร่วงลงไปในแม่น้ำนี่คะ!"]
         }
     },
     {
@@ -91,9 +93,9 @@ const AUDIO_DETAIL = [
                 "にへへ……っ！"
             ],
             English: [
-                "When it's for everyone's sake, the Vigilante Corps won't hesitate!",
-                "Whether it's into fire or into water! We'll dive right in anywhere!",
-                "Nihehe...!"
+                "The Vigilante Crew never hesitates to help another!",
+                "Fire or water, wherever it may be, we'll jump in!",
+                "Eheehee..."
             ],
             Chinese: [
                 "如果是为了大家的话，自警团绝不会犹豫！",
@@ -101,15 +103,16 @@ const AUDIO_DETAIL = [
                 "嘿嘿……！"
             ],
             TraditionalChinese: [
-                "如果是為了大家的話，自警團絕不會猶豫！",
-                "就算是刀山火海！我也都會勇往直前！",
-                "嘿嘿……！"
+                "只要是為了大家，自衛隊絕不會猶豫！",
+                "無論是火中，還是水中！任何地方都會縱身而入！",
+                "咿嘿嘿……！"
             ],
             Korean: [
-                "모든 사람들을 위해 할 때, 비지런트 코퍼스는 주저하지 않을 것입니다!",
-                "불이든 물든, 우린 어디든 잠수할 거야!",
-                "젠장!"
-            ]
+                "모두를 위해서라면, 자경단은 주저하지 않습니다!",
+                "불 속이건, 물 속이건, 어디든지 뛰어들 테니까요!",
+                "니헤헤-"
+            ],
+            Thai: ["ถ้าเป็นการทำเพื่อทุกคนละก็ กลุ่มรักษาความสงบจะไม่รีรอเลยค่ะ!","ไม่ว่าจะในกองไฟหรือในน้ำ ไม่ว่าที่ไหน เราก็จะพุ่งเข้าใส่ค่ะ!","แหะๆๆ"]
         }
     },
     {
@@ -120,9 +123,9 @@ const AUDIO_DETAIL = [
                 "あと、これは洗濯機オッケーなので大丈夫です！"
             ],
             English: [
-                "A hero's costume, you see—",
-                "is meant to shine brightest when you're doing hero work!",
-                "Besides, this one is machine-washable, so it's totally okay!"
+                "A hero's outfit...",
+                "...only shines when doing a hero's work!",
+                "Also, this outfit is machine washable!"
             ],
             Chinese: [
               	"所谓英雄的衣装——",
@@ -130,15 +133,16 @@ const AUDIO_DETAIL = [
                 "另外，这个是可以机洗的所以没关系！"
         	],
             TraditionalChinese: [
-                "所謂英雄的衣裝——",
-                "正是在履行英雄職責時才會閃耀！",
-                "另外，這個是可以機洗的所以沒關係！"
+                "所謂英雄的服裝──",
+                "只有在履行英雄職責的時候才會閃耀！",
+                "另外，這套衣服可以丟洗衣機，所以沒問題的！"
             ],
             Korean: [
-                "영웅의 kostum, 보시다시피",
-                "영웅적인 일을 할 때 가장 밝게 빛나는 것입니다!",
-                "게다가 이건 기계로 씻을 수 있어 괜찮아!"
-            ]
+                "영웅의 옷이란 자고로,",
+                "영웅의 일을 할 때야말로 빛나는 법!",
+                "그리고, 이건 세탁기에 돌려도 괜찮거든요!"
+            ],
+            Thai: ["นับแต่ยุคโบราณ ชุดของฮีโร่","ย่อมเปล่งประกาย ในภารกิจของฮีโร่!","และชุดนี้ก็ ซักเครื่องได้ด้วยค่ะ!"]
        	}
     },
     {
@@ -148,34 +152,35 @@ const AUDIO_DETAIL = [
                 "迷わない者こそ――みんなを守ることができる、と！えへへっ！"
             ],
             English: [
-                "And besides... you're the one who taught me, Sensei.",
-                "That 'only those who don't hesitate... can protect everyone!' Ehehe!"
+                "And I...learned something from you.",
+                "That only those who act can protect the innocent! Eheehee!"
             ],
             Chinese: [
                 "而且……这是您教我的。",
                 "只有不迷茫——才能守护大家！欸嘿嘿！"
   	        ],
             TraditionalChinese: [
-                "而且……這是您教我的。",
-                "只有不迷茫——才能守護大家！欸嘿嘿！"
+                "而且……老師曾經教過我。",
+                "只有不迷惘的人──才能守護大家！耶嘿嘿！"
             ],
             Korean: [
-                "게다가... 넌 내게 가르쳐줬어, 선생님",
-                "'만일 의심하지 않는 사람들만... 모두를 보호할 수 있다!'"
-            ]
+                "게다가……선생님께 배웠으니까요.",
+                "주저하지 않는 자야말로, 모두를 지킬 수 있다, 라고요! 에헤헷!"
+            ],
+            Thai: ["นอกจากนี้... ฉันก็ได้ เรียนรู้มาจากคุณครูว่า","ผู้ที่ไม่รีรอ จะปกป้องทุกคนได้ค่ะ! แหะๆๆ!"]
         }
     },
     {
         dialog: {
             Japanese: [
-                "へへ、え、へえっ……。",
-                "へくしょん！",
+                "へへ、え、へえっ……。へくしょん！！",
+                "へへ、え、へえっ……。へくしょん！！",
                 "ううぅ……。"
             ],
             English: [
-                "Hehe... e-he-...",
-	            "Achoo!",
-                "Uuuu..."
+                "Heehee, a-a... Achoo!!!",
+	            "Heehee, a-a... Achoo!!!",
+                "Ugh..."
             ],
             Chinese: [
                 "嘿嘿，欸，嘿欸……",
@@ -183,15 +188,16 @@ const AUDIO_DETAIL = [
                 "呜呜……"
             ],
             TraditionalChinese: [
-                "嘿嘿，欸，嘿欸……",
-                "阿嚏！！",
+                "嘿嘿，耶，耶嘿……哈啾！！",
+                "嘿嘿，耶，耶嘿……哈啾！！",
                 "嗚嗚……"
             ],
             Korean: [
-                "헤헤…… 에헤헤……",
-                "아초오!",
-                "우와..."
-            ]
+                "헤헤, 에, 엣…… 에츄!!",
+                "헤헤, 에, 엣…… 에츄!!",
+                "우으으……."
+            ],
+            Thai: ["แหะๆ ฮะ... ฮะ... ฮัดชิ้ว!!","แหะๆ ฮะ... ฮะ... ฮัดชิ้ว!!","ซื้ดด..."]
         }
     },
 ];
@@ -303,7 +309,7 @@ function playVoiceline() {
 			track.play().catch(finish);
 
 			if (dialogBox) {
-				textbox.textContent = dialog[window.selectedLanguage][index];
+				textbox.textContent = getSubtitleText(dialog, window.selectedLanguage, index);
 				textbox.style.opacity = 1;
 			}
 		},
@@ -473,6 +479,16 @@ function setMouse(event) {
 	return { x: ax - canvas.width * positionX, y: ay - canvas.height * positionY };
 }
 
+function getSubtitleText(dialog, language, index) {
+	let text = dialog?.[language]?.[index];
+	if (text == null && language === 'Thai') {
+		language = 'English';
+		text = dialog?.[language]?.[index];
+	}
+	textbox.lang = subtitleLocales[language];
+	return text ?? "";
+}
+
 function updateSubtitleLanguage() {
 	let language = subtitleLanguagePreference;
 	if (language === 'auto') {
@@ -486,6 +502,8 @@ function updateSubtitleLanguage() {
 			language = 'Japanese';
 		} else if (primary === 'ko' || primary === 'korean' || primary === 'koreana') {
 			language = 'Korean';
+		} else if (primary === 'th' || primary === 'thai') {
+			language = 'Thai';
 		} else {
 			language = 'English';
 		}
@@ -495,7 +513,7 @@ function updateSubtitleLanguage() {
 	window.selectedLanguage = language;
 	textbox.lang = subtitleLocales[language];
 	const clip = currentTracks.at(-1);
-	if (dialogBox && clip) textbox.textContent = clip.dialog[language][clip.index];
+	if (dialogBox && clip) textbox.textContent = getSubtitleText(clip.dialog, language, clip.index);
 }
 
 function init() {
