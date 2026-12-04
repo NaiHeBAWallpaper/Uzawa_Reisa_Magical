@@ -1,3 +1,5 @@
+![Uzawa Reisa (Magical) wallpaper preview](assets/loading.jpg)
+
 # Uzawa Reisa (Magical)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
